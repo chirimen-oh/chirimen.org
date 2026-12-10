@@ -2,28 +2,9 @@
 
 ## PC側コード
 
-- LiveCodes で開いているコード（`pc.js`）を見てみましょう。
+- PC側のコード（`pc.js`）を見てみましょう。
 
-```js
-import { RelayServer } from "https://www.chirimen.org/remote-connection/js/beta/RelayServer.js";
-
-// webSocketリレーの初期化
-const relay = RelayServer("chirimentest", "chirimenSocket");
-const channel = await relay.subscribe("chirimenLED");
-messageDiv.innerText = "web socketリレーサービスに接続しました";
-
-// メッセージを受信したときに起動する関数
-channel.onmessage = (msg) => {
-  messageDiv.innerText = msg.data;
-};
-
-window.OnLED = () => {
-  channel.send("LED ON");
-};
-window.OffLED = () => {
-  channel.send("LED OFF");
-};
-```
+<iframe src="https://livecodes.io/?config=https://chirimen.org/pizero/esm-examples/remote_gpio_led/pc/livecodes.json&amp;embed=true&amp;theme=light&amp;appLanguage=ja&amp;view=editor" title="LiveCodes: remote_gpio_led の pc.js" loading="lazy" allow="clipboard-write" style="width: 100%; height: 520px; border: 0; border-radius: 0.5rem;"></iframe>
 
 さきほど読んだPiZero側のコードは、メッセージが届くのをひたすら待つだけでした。では、そのメッセージは誰が、どうやって送っているのでしょうか。答えはこのPC側のコードにあります。
 
