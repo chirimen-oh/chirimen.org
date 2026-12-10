@@ -10,6 +10,6 @@
 
 ## 遠隔モニタ(PC/スマホブラウザ)側
 
-[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757?logo=javascript)](https://livecodes.io/?config=https://chirimen.org/pizero/esm-examples/remote_ws1850s/pc/livecodes.json) [![Edit in CodeSandbox](https://img.shields.io/badge/Edit_in_CodeSandbox-black?logo=codesandbox)](https://codesandbox.io/s/github/chirimen-oh/chirimen.org/tree/master/pizero/src/esm-examples/remote_ws1850s/pc?module=pc.js)
+[![LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757?logo=javascript)](https://livecodes.io/?config=https://chirimen.org/pizero/esm-examples/remote_ws1850s/pc/livecodes.json) [![CodeSandbox](https://img.shields.io/badge/Edit_in_CodeSandbox-black?logo=codesandbox)](https://codesandbox.io/s/github/chirimen-oh/chirimen.org/tree/master/pizero/src/esm-examples/remote_ws1850s/pc?module=pc.js)
 
 Note: RC522 のスレーブアドレスはデフォルト値（0x28）を使用しています。明示する場合は `new RC522(port, 0x28)` と書けます。カードをリーダーにかざすとUIDが検出され、ブラウザ側の表示が更新されます。

@@ -23,6 +23,6 @@ TB6612FNGモータードライバーを使って、ブラウザからワイヤ�
 
 ## 遠隔コントローラ(PC/スマホブラウザ)側
 
-[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757?logo=javascript)](https://livecodes.io/?config=https://chirimen.org/pizero/esm-examples/remote_tb6612fng/pc/livecodes.json) [![Edit in CodeSandbox](https://img.shields.io/badge/Edit_in_CodeSandbox-black?logo=codesandbox)](https://codesandbox.io/s/github/chirimen-oh/chirimen.org/tree/master/pizero/src/esm-examples/remote_tb6612fng/pc?module=pc.js)
+[![LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757?logo=javascript)](https://livecodes.io/?config=https://chirimen.org/pizero/esm-examples/remote_tb6612fng/pc/livecodes.json) [![CodeSandbox](https://img.shields.io/badge/Edit_in_CodeSandbox-black?logo=codesandbox)](https://codesandbox.io/s/github/chirimen-oh/chirimen.org/tree/master/pizero/src/esm-examples/remote_tb6612fng/pc?module=pc.js)
 
 「正転」「逆転」「ブレーキ」「フリー(停止)」の各ボタンでモーターの動作を切り替えられます。
