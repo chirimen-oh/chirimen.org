@@ -26,7 +26,7 @@ node main.js
 停止は `Ctrl+C` です。
 
 - 自分専用の開発ディレクトリを作りたい場合は [howToDev](howToDev) を参照してください。
-- リモートExample（`remote_` で始まるもの）は、`main.js` を Raspberry Pi Zero で動かし（`node main.js`）、`pc/` ディレクトリ以下の webApp（index.html と pc.js）をリモートの PC/スマホのブラウザで動かします。webApp は一覧ページの「CSB EDIT」リンクから CodeSandbox 上で編集・実行できます。
+- リモートExample（`remote_` で始まるもの）は、`main.js` を Raspberry Pi Zero で動かし（`node main.js`）、`pc/` ディレクトリ以下の webApp（index.html と pc.js）をリモートの PC/スマホのブラウザで動かします。webApp は一覧ページの「Open in LiveCodes」または「Edit in CodeSandbox」ボタンから編集・実行できます。
 
 ## 基礎知識
 

@@ -1,10 +1,9 @@
 # 6.3 PC サンプルコードの実行
-* CHIRIMEN Panel に戻り、ID: **remote_gpio_led** の行にある ```CSB EDIT``` リンクをクリックする。
-  * CodeSandbox というオンラインの WebApp開発環境のウィンドが開き、PC側のコードが表示され、実行されます。
-    * CodeSandbox を使って編集もできます。
-    * 詳しい解説：[CodeSandbox ガイド](https://csb-jp.github.io/)
-  * 参考画像では、右側のフレームで LED を遠隔コントロールする WebApp がすでに実行されています。
-  * WebApp を使って LED を制御できることを確かめてみましょう。
+* CHIRIMEN Panel に戻り、ID: **remote_gpio_led** の行にある **Open in LiveCodes** ボタンを押す。
+  * オンラインエディター LiveCodes が開き、PC側のコードが表示され、実行されます。
+  * 左側がコード（HTML / CSS / JS のタブで切り替え）、右側が WebApp の実行画面です。
+  * コードを書き換えて、実行することもできます。
+  * 詳しい解説：[LiveCodes ドキュメント](https://livecodes.io/docs/)
+* 右側の WebApp を使って LED を制御できることを確かめてみましょう。
 
-* CodeSandbox の画面構成は次のとおりです。
-![Code Sandbox Image](imgs/RC_CSB.svg)
+[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757?logo=javascript)](https://livecodes.io/?config=https://chirimen.org/pizero/esm-examples/remote_gpio_led/pc/livecodes.json) [![Edit in CodeSandbox](https://img.shields.io/badge/Edit_in_CodeSandbox-black?logo=codesandbox)](https://codesandbox.io/s/github/chirimen-oh/chirimen.org/tree/master/pizero/src/esm-examples/remote_gpio_led/pc?module=pc.js)

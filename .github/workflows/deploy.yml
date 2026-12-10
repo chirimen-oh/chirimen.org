@@ -21,6 +21,8 @@ jobs:
       - name: Build mdbook (pizero)
         working-directory: pizero
         run: mdbook build
+      - name: Generate LiveCodes configs (pizero)
+        run: node pizero/scripts/livecodes-config.mjs
       - name: Build mdbook (electronics)
         working-directory: electronics
         run: mdbook build

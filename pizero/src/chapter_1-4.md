@@ -27,5 +27,7 @@ CHIRIMEN PiZero 版でよく使うリンクをまとめたページです。
   - JavaScript の基本的な言語機能をまとめたチートシートです。
 - [GitHub ハンズオン(PDF)](https://github.com/webiotmakers/github-handson/blob/master/Docs/WIMC_GItHub_HandsOn.pdf)
   - GitHub の基本的な使い方が分かるハンズオン資料です。
+- [LiveCodes ドキュメント](https://livecodes.io/docs/)
+  - ブラウザ上で開発する LiveCodes の使い方を確認しましょう。
 - [CodeSandbox ガイド](https://csb-jp.github.io/)
   - ブラウザ上で開発する CodeSandbox の使い方を確認しましょう。

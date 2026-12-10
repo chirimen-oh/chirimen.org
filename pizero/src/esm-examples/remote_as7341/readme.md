@@ -10,4 +10,6 @@
 
 ## 遠隔モニタ(PC/スマホブラウザ)側
 
-[pc/index.html](https://codesandbox.io/s/github/chirimen-oh/chirimen.org/tree/master/pizero/src/esm-examples/remote_as7341/pc?module=pc.js)を起動します。可視光8チャンネル(F1〜F8)+Clear+NIRの強度をバーグラフとテーブルで表示します。
+[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757?logo=javascript)](https://livecodes.io/?config=https://chirimen.org/pizero/esm-examples/remote_as7341/pc/livecodes.json) [![Edit in CodeSandbox](https://img.shields.io/badge/Edit_in_CodeSandbox-black?logo=codesandbox)](https://codesandbox.io/s/github/chirimen-oh/chirimen.org/tree/master/pizero/src/esm-examples/remote_as7341/pc?module=pc.js)
+
+可視光8チャンネル(F1〜F8)+Clear+NIRの強度をバーグラフとテーブルで表示します。

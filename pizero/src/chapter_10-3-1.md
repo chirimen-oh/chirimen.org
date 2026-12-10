@@ -18,5 +18,5 @@ Raspberry Pi Zero版のコードにHTMLファイルは登場しません。プ�
   *  `import {RelayServer} from "https://www.chirimen.org/remote-connection/js/beta/RelayServer.js";`
 * **エクスポートの指定**：importされるライブラリ側には、importできるオブジェクトを指定するexport文を記述しておきます。
   * `export {RelayServer};`
-* [例を見てみる](https://codesandbox.io/s/github/chirimen-oh/chirimen.org/tree/master/pizero/esm-examples/remote_gpio_led/pc)
+* 例: [![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757?logo=javascript)](https://livecodes.io/?config=https://chirimen.org/pizero/esm-examples/remote_gpio_led/pc/livecodes.json) [![Edit in CodeSandbox](https://img.shields.io/badge/Edit_in_CodeSandbox-black?logo=codesandbox)](https://codesandbox.io/s/github/chirimen-oh/chirimen.org/tree/master/pizero/src/esm-examples/remote_gpio_led/pc?module=pc.js)
 * [Mozilla Developer Networkの解説](https://developer.mozilla.org/ja/docs/Web/JavaScript/Guide/Modules)

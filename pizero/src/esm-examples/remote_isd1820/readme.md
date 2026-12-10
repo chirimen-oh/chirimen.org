@@ -14,6 +14,6 @@
 
 ## 遠隔コントローラ(PC/スマホブラウザ)側
 
-[pc/index.html](https://codesandbox.io/s/github/chirimen-oh/chirimen.org/tree/master/pizero/src/esm-examples/remote_isd1820/pc?module=pc.js)を起動します。
+[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757?logo=javascript)](https://livecodes.io/?config=https://chirimen.org/pizero/esm-examples/remote_isd1820/pc/livecodes.json) [![Edit in CodeSandbox](https://img.shields.io/badge/Edit_in_CodeSandbox-black?logo=codesandbox)](https://codesandbox.io/s/github/chirimen-oh/chirimen.org/tree/master/pizero/src/esm-examples/remote_isd1820/pc?module=pc.js)
 
 「押している間 録音」「押している間 再生」の各ボタンを押している間だけ、録音・再生が行われます。

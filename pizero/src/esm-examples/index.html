@@ -57,7 +57,7 @@
       if (cat == "REMOTE") {
         tbl.insertAdjacentHTML(
           "afterbegin",
-          '<tr><td width="100">ID</td><td width="200">タイトル</td><td width="400">概要</td><td>回路図</td><td>JS GET</td><td>PC側webApp (CodeSandbox)</td>',
+          '<tr><td width="100">ID</td><td width="200">タイトル</td><td width="400">概要</td><td>回路図</td><td>JS GET</td><td>PC側webApp</td>',
         );
       } else {
         tbl.insertAdjacentHTML(
@@ -105,8 +105,10 @@
           const pc_td = document.createElement("td");
           pc_td.innerHTML =
             "<a href='" +
+            getRemotePcLiveCodes(item[0]) +
+            "' target='_pcLiveCodes'><img src='https://img.shields.io/badge/Open%20in%20LiveCodes-575757?logo=javascript' alt='Open in LiveCodes' height='20'></a> <a href='" +
             getRemotePcCsb(item[0]) +
-            "' target='_pcCsb'>CSB EDIT</a>";
+            "' target='_pcCsb'><img src='https://img.shields.io/badge/Edit_in_CodeSandbox-black?logo=codesandbox' alt='Edit in CodeSandbox' height='20'></a>";
           tr.appendChild(pc_td);
         }
 
@@ -155,6 +157,11 @@
         { req: "getSrc", url: jsURL, exampleId: eid, category: cat },
         new URL(iframeReferrer).origin,
       );
+    }
+
+    function getRemotePcLiveCodes(exId) {
+      const config = new URL(`${exId}/pc/livecodes.json`, location.href);
+      return `https://livecodes.io/?config=${encodeURIComponent(config.href)}`;
     }
 
     function getRemotePcCsb(exId) {

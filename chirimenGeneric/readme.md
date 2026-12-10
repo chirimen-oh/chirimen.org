@@ -122,7 +122,7 @@ CHIRIMEN環境のために必要なライブラリや、[I2Cデバイスのド�
   *  `import {RelayServer} from "https://www.chirimen.org/remote-connection/js/beta/RelayServer.js";`
 *  importされるライブラリ側には、importできるオブジェクトを指定するexport文を記述する。
   * `export {RelayServer};`
-* [例を見てみる](https://codesandbox.io/s/github/chirimen-oh/chirimen.org/tree/master/pizero/esm-examples/remote_gpio_led/pc)
+* 例: [![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757?logo=javascript)](https://livecodes.io/?config=https://chirimen.org/pizero/esm-examples/remote_gpio_led/pc/livecodes.json) [![Edit in CodeSandbox](https://img.shields.io/badge/Edit_in_CodeSandbox-black?logo=codesandbox)](https://codesandbox.io/s/github/chirimen-oh/chirimen.org/tree/master/pizero/src/esm-examples/remote_gpio_led/pc?module=pc.js)
 * [Mozilla Developer Networkの解説](https://developer.mozilla.org/ja/docs/Web/JavaScript/Guide/Modules)
 
 
@@ -147,6 +147,8 @@ CHIRIMEN環境のために必要なライブラリや、[I2Cデバイスのド�
 ## 開発環境
 ### GitHub
 * [予備知識・資料集を参照ください](../reference#github-)
+### LiveCodes
+* [LiveCodes ドキュメント](https://livecodes.io/docs/)
 ### CodeSandbox
 * [予備知識・資料集を参照ください](../reference#github-)
 * ![CodeSandbox画面](../pizero/imgs/RC_CSB.svg)
@@ -551,7 +553,7 @@ var humidity = 100 * (mdata[3] * 256 + mdata[4]) / 65535.0;
 
 # IoT
 これまでのチュートリアルでは、いずれもそのコンピュータに直接接続されたデバイスを使うものでした。このようなシステムは「スタンドアロン」と呼ばれます。
-今までは、ウェブブラウザを使っていたのに、実はウェブの重要な機能～インターネット上の情報基盤WWWを活用したシステムを作っていなかったのです。（開発環境としてはgithubやcodesandboxなどWWW上の情報サービスを活用していますが）
+今までは、ウェブブラウザを使っていたのに、実はウェブの重要な機能～インターネット上の情報基盤WWWを活用したシステムを作っていなかったのです。（開発環境としてはgithubやLiveCodesなどWWW上の情報サービスを活用していますが）
 
 このようなインターネットを活用するシステムのことをIoT (Internet of Thingの略)と呼びます。ただし単にPCやスマホで使うウェブサービスがIoTと呼ばれることがありません。チュートリアルで学んだようなセンサーやアクチュエータがシステムに組み込まれ、物理的なモノと相互作用するようなものを特にIoTと呼びます。（なお、WWWを用いずネットワーク部のインターネットだけを使ったものでもIoTと呼びます。詳しくは[wiki](https://ja.wikipedia.org/wiki/%E3%83%A2%E3%83%8E%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%8D%E3%83%83%E3%83%88)や、[こちらの資料](https://smartiot-forum.jp/application/files/5315/8642/5503/iot-jinzai-text_verR0202.pdf)なども参考にしてください）
 

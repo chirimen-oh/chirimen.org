@@ -12,4 +12,4 @@ I2Cバスに加えて、GPIOポート5を雷検出のトリガーとして使用
 
 ## 遠隔モニタ(PC/スマホブラウザ)側
 
-[pc/index.html](https://codesandbox.io/s/github/chirimen-oh/chirimen.org/tree/master/pizero/src/esm-examples/remote_as3935/pc?module=pc.js)を起動します。
+[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757?logo=javascript)](https://livecodes.io/?config=https://chirimen.org/pizero/esm-examples/remote_as3935/pc/livecodes.json) [![Edit in CodeSandbox](https://img.shields.io/badge/Edit_in_CodeSandbox-black?logo=codesandbox)](https://codesandbox.io/s/github/chirimen-oh/chirimen.org/tree/master/pizero/src/esm-examples/remote_as3935/pc?module=pc.js)

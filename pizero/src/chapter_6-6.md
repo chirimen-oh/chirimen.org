@@ -2,7 +2,7 @@
 
 ## PC側コード
 
-- CodeSandboxで開いている `pc.js` を見てみましょう。
+- LiveCodes で開いているコード（`pc.js`）を見てみましょう。
 
 ```js
 import { RelayServer } from "https://www.chirimen.org/remote-connection/js/beta/RelayServer.js";

@@ -1,5 +1,5 @@
 [tasks]
-build = "bundle && bundle exec jekyll build && mdbook build pizero"
+build = "bundle && bundle exec jekyll build && mdbook build pizero && node pizero/scripts/livecodes-config.mjs"
 
 [tools]
 mdbook = "0.5.4"

@@ -12,6 +12,8 @@ CHIRIMEN を利用するに際して、知っておくと良い予備知識や�
 
 - [GitHub ハンズオン](https://github.com/webiotmakers/github-handson)
   - GitHub の基本的な使い方の分かるハンズオン資料です。
+- [LiveCodes ドキュメント](https://livecodes.io/docs/)
+  - ブラウザ上で開発する LiveCodes の使い方を確認しましょう。
 - [CodeSandbox ガイド](https://csb-jp.github.io/)
   - ブラウザ上で開発する CodeSandbox の使い方を確認しましょう。
 

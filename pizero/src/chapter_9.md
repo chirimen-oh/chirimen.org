@@ -4,6 +4,8 @@ CHIRIMEN for Raspberry Pi を利用する際に役立つ予備知識と、周辺
 
 - [GitHub ハンズオン](https://github.com/webiotmakers/github-handson)
   - GitHub の基本的な使い方を学べるハンズオン資料です。
+- [LiveCodes ドキュメント](https://livecodes.io/docs/)
+  - ブラウザ上で開発できる LiveCodes の使い方を解説しています。
 - [CodeSandbox ガイド](https://csb-jp.github.io/)
   - ブラウザ上で開発できる CodeSandbox の使い方を解説しています。
 - [JavaScript 初学者向け資料集](/js/)
